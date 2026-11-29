@@ -1,0 +1,4 @@
+{"id": "x-2026-11-21T10:00:00.000Z", "timestamp": "2026-11-21T10:00:00.000Z", "payload": {"type": "session_start"}}
+{"id": "x-2026-11-21T10:00:01.000Z", "timestamp": "2026-11-21T10:00:01.000Z", "payload": {"type": "tool_call", "toolCallId": "z1", "toolName": "disclose_context", "actionType": "disclose_context", "kind": "other", "args": {"name": "other-skill"}, "status": "approved"}}
+{"id": "x-2026-11-21T10:00:02.000Z", "timestamp": "2026-11-21T10:00:02.000Z", "payload": {"type": "tool_result", "toolCallId": "z1", "success": true}}
+{"id": "x-2026-11-21T10:00:03.000Z", "timestamp": "2026-11-21T10:00:03.000Z", "payload": {"type": "usage_summary", "promptTurnSummaries": [{"usage": 9.99, "usedTools": []}]}}

@@ -1,0 +1,1 @@
+{"v": 1, "id": "b1", "ts": "2026-11-20T12:00:00+09:00", "producer": "fixture", "target": {"source": "copilot-cli", "session": "cop-1"}, "kind": "verdict", "value": "good"}

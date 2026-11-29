@@ -1,0 +1,27 @@
+{"type": "session.start", "timestamp": "2026-11-20T10:00:00.000Z", "data": {"sessionId": "cop-1", "context": {"cwd": "C:/work/ws"}}}
+{"type": "user.message", "timestamp": "2026-11-20T10:00:01.000Z", "data": {"content": "SECRET_PROMPT_MARKER お願いします"}}
+{"type": "skill.invoked", "timestamp": "2026-11-20T10:00:02.000Z", "data": {"skillName": "probe-skill", "skillPath": "C:/work/ws/.agents/skills/probe-skill/SKILL.md"}}
+{"type": "skill.invoked_ref", "timestamp": "2026-11-20T10:00:02.500Z", "data": {"skillName": "probe-skill", "references": ["C:/work/ws/.agents/skills/probe-skill/references/alpha.md", "C:/work/ws/.agents/skills/probe-skill/references/beta.md", "C:/work/ws/.agents/skills/probe-skill/references/gamma.md"]}}
+{"type": "skill.context_delivered_ref", "timestamp": "2026-11-20T10:00:03.000Z", "data": {"delivered": ["C:/work/ws/.agents/skills/probe-skill/SKILL.md", "C:/work/ws/.agents/skills/probe-skill/references/alpha.md"]}}
+{"type": "assistant.turn_start", "timestamp": "2026-11-20T10:00:04.000Z", "data": {}}
+{"type": "tool.execution_start", "timestamp": "2026-11-20T10:00:05.000Z", "data": {"toolCallId": "tc1", "toolName": "view", "arguments": {"path": "C:/work/ws/.agents/skills/probe-skill/references/alpha.md"}}}
+{"type": "tool.execution_complete", "timestamp": "2026-11-20T10:00:06.000Z", "data": {"toolCallId": "tc1", "toolName": "view", "success": true}}
+{"type": "tool.execution_start", "timestamp": "2026-11-20T10:00:07.000Z", "data": {"toolCallId": "tc2", "toolName": "view", "arguments": {"path": "C:/work/ws/.agents/skills/probe-skill/references/beta.md"}}}
+{"type": "tool.execution_complete", "timestamp": "2026-11-20T10:00:08.000Z", "data": {"toolCallId": "tc2", "toolName": "view", "success": true}}
+{"type": "tool.execution_start", "timestamp": "2026-11-20T10:00:09.000Z", "data": {"toolCallId": "tc3", "toolName": "view", "arguments": {"path": "C:/work/ws/.agents/skills/probe-skill/references/beta.md"}}}
+{"type": "tool.execution_complete", "timestamp": "2026-11-20T10:00:10.000Z", "data": {"toolCallId": "tc3", "toolName": "view", "success": true}}
+{"type": "session.usage_record", "timestamp": "2026-11-20T10:00:11.000Z", "data": {"usage": {"inputTokens": 1000, "outputTokens": 100, "cacheReadTokens": 500, "cacheWriteTokens": 50, "reasoningTokens": 0}, "context_current_tokens": 2000, "context_token_limit": 200000}}
+{"type": "assistant.turn_end", "timestamp": "2026-11-20T10:00:12.000Z", "data": {}}
+{"type": "assistant.turn_start", "timestamp": "2026-11-20T10:01:00.000Z", "data": {}}
+{"type": "skill.context_delivered_ref", "timestamp": "2026-11-20T10:01:01.000Z", "data": {"delivered": ["C:/work/ws/.agents/skills/probe-skill/references/alpha.md"]}}
+{"type": "tool.execution_start", "timestamp": "2026-11-20T10:01:02.000Z", "data": {"toolCallId": "tc4", "toolName": "edit", "arguments": {"path": "C:/work/ws/.agents/skills/probe-skill/references/alpha.md"}}}
+{"type": "tool.execution_complete", "timestamp": "2026-11-20T10:01:03.000Z", "data": {"toolCallId": "tc4", "toolName": "edit", "success": true}}
+{"type": "tool.execution_start", "timestamp": "2026-11-20T10:01:04.000Z", "data": {"toolCallId": "tc5", "toolName": "view", "arguments": {"path": "C:/work/ws/.agents/skills/probe-skill/references/alpha.md"}}}
+{"type": "tool.execution_complete", "timestamp": "2026-11-20T10:01:05.000Z", "data": {"toolCallId": "tc5", "toolName": "view", "success": true}}
+{"type": "tool.execution_start", "timestamp": "2026-11-20T10:01:06.000Z", "data": {"toolCallId": "tc6", "toolName": "grep", "arguments": {"pattern": "TODO", "path": "C:/work/ws"}}}
+{"type": "tool.execution_complete", "timestamp": "2026-11-20T10:01:07.000Z", "data": {"toolCallId": "tc6", "toolName": "grep", "success": false}}
+{"type": "tool.execution_start", "timestamp": "2026-11-20T10:01:08.000Z", "data": {"toolCallId": "tc7", "toolName": "grep", "arguments": {"pattern": "TODO", "path": "C:/work/ws"}}}
+{"type": "tool.execution_complete", "timestamp": "2026-11-20T10:01:09.000Z", "data": {"toolCallId": "tc7", "toolName": "grep", "success": false}}
+{"type": "session.usage_record", "timestamp": "2026-11-20T10:01:10.000Z", "data": {"usage": {"inputTokens": 2000, "outputTokens": 200, "cacheReadTokens": 1500, "cacheWriteTokens": 60, "reasoningTokens": 10}}}
+{broken line
+{"type": "assistant.turn_end", "timestamp": "2026-11-20T10:01:11.000Z", "data": {}}

@@ -1,0 +1,1 @@
+{"v": 1, "id": "c1", "ts": "2026-11-21T15:00:00+09:00", "producer": "fixture", "target": {"source": "kiro", "session": "sess_11111111-2222-3333-4444-555555555555"}, "kind": "verdict", "value": "good", "text": "うまくいった"}

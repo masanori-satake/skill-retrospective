@@ -1,0 +1,6 @@
+{"v": 1, "id": "a1", "ts": "2026-11-20T12:00:00+09:00", "producer": "fixture", "target": {"source": "copilot-cli", "session": "cop-1"}, "kind": "verdict", "value": "bad", "text": "手戻りが多かった"}
+{"v": 1, "id": "a2", "ts": "2026-11-20T12:05:00+09:00", "producer": "fixture", "target": {"source": "copilot-cli", "session": "cop-1"}, "kind": "note", "text": "途中で同じファイルを何度も読んでいた"}
+{"v": 1, "id": "a3", "ts": "2026-11-20T11:00:00+09:00", "producer": "fixture", "target": {"source": "copilot-cli", "session": "cop-1"}, "kind": "verdict", "value": "ok"}
+{"v": 1, "id": "a4", "ts": "2026-11-21T12:00:00+09:00", "producer": "fixture", "target": {"source": "kiro", "session": "sess_11111111-2222-3333-4444-555555555555"}, "kind": "verdict", "value": "bad", "text": "取り消される評価"}
+{"v": 1, "id": "a4", "ts": "2026-11-21T13:00:00+09:00", "producer": "fixture", "target": {"source": "kiro", "session": "sess_11111111-2222-3333-4444-555555555555"}, "kind": "retract"}
+{broken annotation line

@@ -1,0 +1,18 @@
+{"id": "x-2026-11-21T09:00:00.000Z", "timestamp": "2026-11-21T09:00:00.000Z", "payload": {"type": "session_start"}}
+{"id": "x-2026-11-21T09:00:01.000Z", "timestamp": "2026-11-21T09:00:01.000Z", "payload": {"type": "turn_start"}}
+{"id": "x-2026-11-21T09:00:02.000Z", "timestamp": "2026-11-21T09:00:02.000Z", "payload": {"type": "user", "content": "SECRET_PROMPT_MARKER よろしく"}}
+{"id": "x-2026-11-21T09:00:03.000Z", "timestamp": "2026-11-21T09:00:03.000Z", "payload": {"type": "steering_inclusion", "documents": ["file:///C:/work/ws/.kiro/steering/guide.md"]}}
+{"id": "x-2026-11-21T09:00:04.000Z", "timestamp": "2026-11-21T09:00:04.000Z", "payload": {"type": "tool_call", "toolCallId": "k1", "toolName": "disclose_context", "actionType": "disclose_context", "kind": "other", "args": {"name": "probe-skill"}, "status": "approved"}}
+{"id": "x-2026-11-21T09:00:05.000Z", "timestamp": "2026-11-21T09:00:05.000Z", "payload": {"type": "tool_result", "toolCallId": "k1", "success": true}}
+{"id": "x-2026-11-21T09:00:06.000Z", "timestamp": "2026-11-21T09:00:06.000Z", "payload": {"type": "tool_call", "toolCallId": "k2", "toolName": "read_file", "actionType": "read_files", "kind": "read", "args": {"path": "c:\\Users\\test\\ws\\.kiro\\skills\\probe-skill\\SKILL.md"}, "status": "approved"}}
+{"id": "x-2026-11-21T09:00:07.000Z", "timestamp": "2026-11-21T09:00:07.000Z", "payload": {"type": "tool_result", "toolCallId": "k2", "success": true}}
+{"id": "x-2026-11-21T09:00:08.000Z", "timestamp": "2026-11-21T09:00:08.000Z", "payload": {"type": "tool_call", "toolCallId": "k3", "toolName": "read_file", "actionType": "read_files", "kind": "read", "args": {"path": "c:\\Users\\test\\ws\\.kiro\\skills\\probe-skill\\references\\alpha.md"}, "status": "approved"}}
+{"id": "x-2026-11-21T09:00:09.000Z", "timestamp": "2026-11-21T09:00:09.000Z", "payload": {"type": "tool_result", "toolCallId": "k3", "success": true}}
+{"id": "x-2026-11-21T09:00:10.000Z", "timestamp": "2026-11-21T09:00:10.000Z", "payload": {"type": "tool_call", "toolCallId": "k4", "toolName": "read_file", "actionType": "read_files", "kind": "read", "args": {"path": "c:\\Users\\test\\ws\\.kiro\\skills\\probe-skill\\references\\alpha.md"}, "status": "approved"}}
+{"id": "x-2026-11-21T09:00:11.000Z", "timestamp": "2026-11-21T09:00:11.000Z", "payload": {"type": "tool_result", "toolCallId": "k4", "success": true}}
+{"id": "x-2026-11-21T09:00:12.000Z", "timestamp": "2026-11-21T09:00:12.000Z", "payload": {"type": "tool_call", "toolCallId": "k5", "toolName": "write_to_file", "actionType": "write_to_file", "kind": "write", "args": {"path": "c:\\Users\\test\\ws\\.kiro\\skills\\probe-skill\\references\\alpha.md"}, "status": "approved"}}
+{"id": "x-2026-11-21T09:00:13.000Z", "timestamp": "2026-11-21T09:00:13.000Z", "payload": {"type": "tool_result", "toolCallId": "k5", "success": true}}
+{"id": "x-2026-11-21T09:00:14.000Z", "timestamp": "2026-11-21T09:00:14.000Z", "payload": {"type": "tool_call", "toolCallId": "k6", "toolName": "read_file", "actionType": "read_files", "kind": "read", "args": {"path": "c:\\Users\\test\\ws\\.kiro\\skills\\probe-skill\\references\\alpha.md"}, "status": "approved"}}
+{"id": "x-2026-11-21T09:00:15.000Z", "timestamp": "2026-11-21T09:00:15.000Z", "payload": {"type": "tool_result", "toolCallId": "k6", "success": true}}
+{"id": "x-2026-11-21T09:00:16.000Z", "timestamp": "2026-11-21T09:00:16.000Z", "payload": {"type": "usage_summary", "promptTurnSummaries": [{"unit": "credit", "usage": 1.25, "usedTools": ["disclose_context", "read_file"]}]}}
+{"id": "x-2026-11-21T09:00:17.000Z", "timestamp": "2026-11-21T09:00:17.000Z", "payload": {"type": "turn_end"}}

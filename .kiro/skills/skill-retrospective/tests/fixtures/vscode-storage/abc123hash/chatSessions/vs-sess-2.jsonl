@@ -1,0 +1,3 @@
+{"kind": 0, "v": {"version": 3, "creationDate": 1795345200000, "sessionId": "vs-2", "requests": [], "inputState": {}}}
+{"kind": 2, "k": ["requests"], "v": [{"timestamp": 1795345200000, "message": {"text": "diff replay"}, "promptTokens": 100, "completionTokens": 10, "copilotCredits": 0, "response": [{"kind": "toolInvocationSerialized", "toolId": "copilot_readFile", "toolCallId": "w1", "isComplete": true, "startedAt": 1795345200000, "completedAt": 1795345200500, "invocationMessage": {"value": "Reading file", "uris": {"0": {"path": "c:/work/ws/.agents/skills/probe-skill/SKILL.md", "query": "vscodeLinkType=skill"}}}}]}]}
+{"kind": 1, "k": ["customTitle"], "v": "replay test"}
