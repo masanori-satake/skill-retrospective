@@ -24,7 +24,7 @@ repos:
   # Ruff: 高速な Python リンター。
   # バグに直結しやすいエラー系ルール（E9, F 等）に絞って有効化。詳細な設定は ruff.toml を参照。
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.3
+    rev: v0.17.6
     hooks:
       - id: ruff
         args: [--fix]
